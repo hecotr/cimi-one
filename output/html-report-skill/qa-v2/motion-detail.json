@@ -1,0 +1,14 @@
+{
+  "initial": "80px",
+  "during": "711.853px",
+  "final": "830px",
+  "focused": "s4",
+  "reduced": {
+    "cx": "80px",
+    "animations": 0
+  },
+  "galleryOverflow": false,
+  "galleryCount": 3,
+  "noJsPanels": 4,
+  "passed": true
+}

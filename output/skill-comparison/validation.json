@@ -1,0 +1,220 @@
+{
+  "checks": [
+    {
+      "key": "frontend-design",
+      "width": 1280,
+      "overflow": false,
+      "oversize": [],
+      "title": "Super-Agent / 让工作围绕目标推进"
+    },
+    {
+      "key": "hallmark",
+      "width": 1280,
+      "overflow": false,
+      "oversize": [],
+      "title": "Super-Agent / 任务贯穿执行与交付"
+    },
+    {
+      "key": "web-artifacts-builder",
+      "width": 1280,
+      "overflow": false,
+      "oversize": [],
+      "title": "Super-Agent / 交互汇报"
+    },
+    {
+      "key": "frontend-design",
+      "width": 1024,
+      "overflow": false,
+      "oversize": [],
+      "title": "Super-Agent / 让工作围绕目标推进"
+    },
+    {
+      "key": "hallmark",
+      "width": 1024,
+      "overflow": false,
+      "oversize": [],
+      "title": "Super-Agent / 任务贯穿执行与交付"
+    },
+    {
+      "key": "web-artifacts-builder",
+      "width": 1024,
+      "overflow": false,
+      "oversize": [],
+      "title": "Super-Agent / 交互汇报"
+    },
+    {
+      "key": "frontend-design",
+      "width": 736,
+      "overflow": false,
+      "oversize": [],
+      "title": "Super-Agent / 让工作围绕目标推进"
+    },
+    {
+      "key": "hallmark",
+      "width": 736,
+      "overflow": false,
+      "oversize": [],
+      "title": "Super-Agent / 任务贯穿执行与交付"
+    },
+    {
+      "key": "web-artifacts-builder",
+      "width": 736,
+      "overflow": false,
+      "oversize": [],
+      "title": "Super-Agent / 交互汇报"
+    },
+    {
+      "key": "frontend-design",
+      "width": 390,
+      "overflow": false,
+      "oversize": [],
+      "title": "Super-Agent / 让工作围绕目标推进"
+    },
+    {
+      "key": "hallmark",
+      "width": 390,
+      "overflow": false,
+      "oversize": [],
+      "title": "Super-Agent / 任务贯穿执行与交付"
+    },
+    {
+      "key": "web-artifacts-builder",
+      "width": 390,
+      "overflow": false,
+      "oversize": [],
+      "title": "Super-Agent / 交互汇报"
+    },
+    {
+      "key": "frontend-design",
+      "width": 320,
+      "overflow": false,
+      "oversize": [],
+      "title": "Super-Agent / 让工作围绕目标推进"
+    },
+    {
+      "key": "hallmark",
+      "width": 320,
+      "overflow": false,
+      "oversize": [],
+      "title": "Super-Agent / 任务贯穿执行与交付"
+    },
+    {
+      "key": "web-artifacts-builder",
+      "width": 320,
+      "overflow": false,
+      "oversize": [],
+      "title": "Super-Agent / 交互汇报"
+    },
+    {
+      "key": "frontend-slides",
+      "width": 1920,
+      "slide": 1,
+      "footerOverlaps": [],
+      "ratio": 1.7777777777777777,
+      "overflow": [],
+      "activeCount": 1
+    },
+    {
+      "key": "frontend-slides",
+      "width": 1920,
+      "slide": 2,
+      "footerOverlaps": [],
+      "ratio": 1.7777777777777777,
+      "overflow": [],
+      "activeCount": 1
+    },
+    {
+      "key": "frontend-slides",
+      "width": 1920,
+      "slide": 3,
+      "footerOverlaps": [],
+      "ratio": 1.7777777777777777,
+      "overflow": [],
+      "activeCount": 1
+    },
+    {
+      "key": "frontend-slides",
+      "width": 1920,
+      "slide": 4,
+      "footerOverlaps": [],
+      "ratio": 1.7777777777777777,
+      "overflow": [],
+      "activeCount": 1
+    },
+    {
+      "key": "frontend-slides",
+      "width": 1920,
+      "slide": 5,
+      "footerOverlaps": [],
+      "ratio": 1.7777777777777777,
+      "overflow": [],
+      "activeCount": 1
+    },
+    {
+      "key": "frontend-slides",
+      "width": 1920,
+      "slide": 6,
+      "footerOverlaps": [],
+      "ratio": 1.7777777777777777,
+      "overflow": [],
+      "activeCount": 1
+    },
+    {
+      "key": "frontend-slides",
+      "width": 1920,
+      "slide": 7,
+      "footerOverlaps": [],
+      "ratio": 1.7777777777777777,
+      "overflow": [],
+      "activeCount": 1
+    },
+    {
+      "key": "frontend-slides",
+      "width": 1920,
+      "slide": 8,
+      "footerOverlaps": [],
+      "ratio": 1.7777777777777777,
+      "overflow": [],
+      "activeCount": 1
+    },
+    {
+      "key": "frontend-slides",
+      "width": 1280,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "key": "frontend-slides",
+      "width": 736,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "key": "frontend-slides",
+      "width": 390,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "key": "frontend-slides",
+      "width": 320,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "key": "gallery",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "key": "gallery",
+      "width": 320,
+      "overflow": false
+    }
+  ],
+  "issues": [],
+  "errors": [],
+  "brokenImages": [],
+  "badLinks": [],
+  "interactions": "passed",
+  "editing": "passed",
+  "fixedStage": "passed",
+  "print": "all 8 slides visible",
+  "huashu": "separately validated; awaiting selected direction"
+}

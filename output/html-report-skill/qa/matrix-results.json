@@ -1,0 +1,50 @@
+[
+  {
+    "report": "demo\\atlas\\report-blueprint.html",
+    "code": 0,
+    "output": "{\n  \"passed\": true,\n  \"mode\": \"atlas\",\n  \"views\": 12,\n  \"errors\": [],\n  \"networkRequests\": 0,\n  \"issues\": [],\n  \"printedSections\": 4\n}\n",
+    "errors": ""
+  },
+  {
+    "report": "demo\\brief\\report-editorial.html",
+    "code": 0,
+    "output": "{\n  \"passed\": true,\n  \"mode\": \"brief\",\n  \"views\": 9,\n  \"errors\": [],\n  \"networkRequests\": 0,\n  \"issues\": [],\n  \"printedSections\": 3\n}\n",
+    "errors": ""
+  },
+  {
+    "report": "demo\\brief\\report-forest.html",
+    "code": 0,
+    "output": "{\n  \"passed\": true,\n  \"mode\": \"brief\",\n  \"views\": 9,\n  \"errors\": [],\n  \"networkRequests\": 0,\n  \"issues\": [],\n  \"printedSections\": 3\n}\n",
+    "errors": ""
+  },
+  {
+    "report": "demo\\brief\\report-paper.html",
+    "code": 0,
+    "output": "{\n  \"passed\": true,\n  \"mode\": \"brief\",\n  \"views\": 9,\n  \"errors\": [],\n  \"networkRequests\": 0,\n  \"issues\": [],\n  \"printedSections\": 3\n}\n",
+    "errors": ""
+  },
+  {
+    "report": "demo\\deck\\report-paper.html",
+    "code": 0,
+    "output": "{\n  \"passed\": true,\n  \"mode\": \"deck\",\n  \"views\": 12,\n  \"errors\": [],\n  \"networkRequests\": 0,\n  \"issues\": [],\n  \"printedSections\": 4\n}\n",
+    "errors": ""
+  },
+  {
+    "report": "demo\\deck\\report-stage.html",
+    "code": 0,
+    "output": "{\n  \"passed\": true,\n  \"mode\": \"deck\",\n  \"views\": 12,\n  \"errors\": [],\n  \"networkRequests\": 0,\n  \"issues\": [],\n  \"printedSections\": 4\n}\n",
+    "errors": ""
+  },
+  {
+    "report": "demo\\report\\report-editorial.html",
+    "code": 0,
+    "output": "{\n  \"passed\": true,\n  \"mode\": \"report\",\n  \"views\": 12,\n  \"errors\": [],\n  \"networkRequests\": 0,\n  \"issues\": [],\n  \"printedSections\": 4\n}\n",
+    "errors": ""
+  },
+  {
+    "report": "demo\\report\\report-minimal.html",
+    "code": 0,
+    "output": "{\n  \"passed\": true,\n  \"mode\": \"report\",\n  \"views\": 12,\n  \"errors\": [],\n  \"networkRequests\": 0,\n  \"issues\": [],\n  \"printedSections\": 4\n}\n",
+    "errors": ""
+  }
+]

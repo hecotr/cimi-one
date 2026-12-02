@@ -1,0 +1,312 @@
+{
+  "version": 2,
+  "scope": "18 original reusable two-section starters; examples are not complete reports for arbitrary documents",
+  "templates": [
+    {
+      "id": "paper-memo",
+      "name": "决策备忘录",
+      "style": "paper",
+      "mode": "brief",
+      "structure": "decision",
+      "layout": "stamp + ruled evidence + decision margin",
+      "motion": "fade",
+      "fit": "材料需要明确推荐、比较理由与行动条件时。",
+      "required_fields": [
+        "推荐",
+        "关键依据",
+        "决策条件",
+        "重要边界"
+      ],
+      "preview_sections": 2
+    },
+    {
+      "id": "paper-letter",
+      "name": "领导信",
+      "style": "paper",
+      "mode": "report",
+      "structure": "product",
+      "layout": "letter + marginal annotations + signature",
+      "motion": "fade",
+      "fit": "异步预读，需要用连贯文字解释价值与边界时。",
+      "required_fields": [
+        "一句结论",
+        "用户变化",
+        "业务理由",
+        "阶段边界"
+      ],
+      "preview_sections": 2
+    },
+    {
+      "id": "paper-dossier",
+      "name": "批注证据简报",
+      "style": "paper",
+      "mode": "brief",
+      "structure": "research",
+      "layout": "finding headline + evidence table + margin notes",
+      "motion": "fade",
+      "fit": "调研材料包含事实、推断与未决问题，需要可追溯判断时。",
+      "required_fields": [
+        "核心发现",
+        "证据位置",
+        "事实状态",
+        "待核实事项"
+      ],
+      "preview_sections": 2
+    },
+    {
+      "id": "forest-board",
+      "name": "进展指挥板",
+      "style": "forest",
+      "mode": "brief",
+      "structure": "progress",
+      "layout": "status block + horizontal evidence lanes",
+      "motion": "lift",
+      "fit": "需要快速判断阶段、已完成证据和阻塞时。",
+      "required_fields": [
+        "总状态",
+        "已完成",
+        "当前工作",
+        "阻塞"
+      ],
+      "preview_sections": 2
+    },
+    {
+      "id": "forest-journey",
+      "name": "产品旅程",
+      "style": "forest",
+      "mode": "deck",
+      "structure": "product",
+      "layout": "value statement + orbit of responsibilities",
+      "motion": "lift",
+      "fit": "介绍产品如何围绕用户目标组织工作时。",
+      "required_fields": [
+        "目标用户",
+        "核心价值",
+        "使用过程",
+        "能力边界"
+      ],
+      "preview_sections": 2
+    },
+    {
+      "id": "forest-change",
+      "name": "工作方式对照",
+      "style": "forest",
+      "mode": "report",
+      "structure": "solution",
+      "layout": "two process planes + connecting transition",
+      "motion": "lift",
+      "fit": "材料主要解释采用方案前后，工作分工如何改变时。",
+      "required_fields": [
+        "现有负担",
+        "目标变化",
+        "责任分工",
+        "验证条件"
+      ],
+      "preview_sections": 2
+    },
+    {
+      "id": "editorial-cover",
+      "name": "杂志封面",
+      "style": "editorial",
+      "mode": "deck",
+      "structure": "product",
+      "layout": "oversize headline + vertical spine + editorial quote",
+      "motion": "wipe",
+      "fit": "短讲需要鲜明观点，再展开产品逻辑时。",
+      "required_fields": [
+        "核心主张",
+        "价值依据",
+        "范围",
+        "阶段"
+      ],
+      "preview_sections": 2
+    },
+    {
+      "id": "editorial-story",
+      "name": "观点长文",
+      "style": "editorial",
+      "mode": "report",
+      "structure": "research",
+      "layout": "margin rail + flowing essay + pull quote",
+      "motion": "wipe",
+      "fit": "需要论证一个判断，保留阅读节奏和旁注时。",
+      "required_fields": [
+        "核心判断",
+        "论证",
+        "反例或边界",
+        "启示"
+      ],
+      "preview_sections": 2
+    },
+    {
+      "id": "editorial-case",
+      "name": "场景案卷",
+      "style": "editorial",
+      "mode": "report",
+      "structure": "product",
+      "layout": "task quotation + fact column + input-output strip",
+      "motion": "wipe",
+      "fit": "用一个具体任务说明产品价值与使用边界时。",
+      "required_fields": [
+        "用户任务",
+        "输入",
+        "处理责任",
+        "交付物"
+      ],
+      "preview_sections": 2
+    },
+    {
+      "id": "blueprint-map",
+      "name": "系统关系图谱",
+      "style": "blueprint",
+      "mode": "atlas",
+      "structure": "solution",
+      "layout": "connected system graph + semantic legend",
+      "motion": "lift",
+      "fit": "系统包含多个角色、资源和责任关系时。",
+      "required_fields": [
+        "总体结论",
+        "角色",
+        "关系",
+        "信任或责任边界"
+      ],
+      "preview_sections": 2
+    },
+    {
+      "id": "blueprint-sequence",
+      "name": "执行泳道",
+      "style": "blueprint",
+      "mode": "deck",
+      "structure": "solution",
+      "layout": "actor swimlanes + chronological event handoff",
+      "motion": "lift",
+      "fit": "需要解释跨角色的执行顺序与交接时。",
+      "required_fields": [
+        "总体方案",
+        "参与方",
+        "事件顺序",
+        "返回证据"
+      ],
+      "preview_sections": 2
+    },
+    {
+      "id": "blueprint-matrix",
+      "name": "架构取舍矩阵",
+      "style": "blueprint",
+      "mode": "atlas",
+      "structure": "decision",
+      "layout": "verdict margin + categorical tradeoff matrix",
+      "motion": "lift",
+      "fit": "存在几条架构路径，需要对照约束而不是主观评分时。",
+      "required_fields": [
+        "推荐路径",
+        "备选",
+        "评估标准",
+        "待验证条件"
+      ],
+      "preview_sections": 2
+    },
+    {
+      "id": "minimal-ledger",
+      "name": "状态证据账本",
+      "style": "minimal",
+      "mode": "brief",
+      "structure": "progress",
+      "layout": "large state typography + compact evidence ledger",
+      "motion": "fade",
+      "fit": "进展证据明确，但没有可信的完成率或收益数字时。",
+      "required_fields": [
+        "当前阶段",
+        "证据",
+        "未完成项",
+        "下一步"
+      ],
+      "preview_sections": 2
+    },
+    {
+      "id": "minimal-options",
+      "name": "方案比较表",
+      "style": "minimal",
+      "mode": "report",
+      "structure": "decision",
+      "layout": "recommendation header + open comparison table",
+      "motion": "fade",
+      "fit": "备选方案信息密集，读者需要快速横向核对时。",
+      "required_fields": [
+        "推荐",
+        "备选",
+        "收益与代价",
+        "条件"
+      ],
+      "preview_sections": 2
+    },
+    {
+      "id": "minimal-roadmap",
+      "name": "验证关口路线图",
+      "style": "minimal",
+      "mode": "deck",
+      "structure": "progress",
+      "layout": "horizontal evidence gates + current-stage flag",
+      "motion": "lift",
+      "fit": "需要说明推进顺序，但没有已批准的排期时。",
+      "required_fields": [
+        "总判断",
+        "关口",
+        "通过证据",
+        "未知依赖"
+      ],
+      "preview_sections": 2
+    },
+    {
+      "id": "stage-thesis",
+      "name": "单一主张",
+      "style": "stage",
+      "mode": "deck",
+      "structure": "product",
+      "layout": "oversized thesis + delivery ladder",
+      "motion": "lift",
+      "fit": "短时间讲清一个产品主张，需要强视觉焦点时。",
+      "required_fields": [
+        "一句主张",
+        "支撑逻辑",
+        "范围",
+        "边界"
+      ],
+      "preview_sections": 2
+    },
+    {
+      "id": "stage-spotlight",
+      "name": "聚光逐步讲解",
+      "style": "stage",
+      "mode": "deck",
+      "structure": "solution",
+      "layout": "outline numeral + spotlighted responsibility",
+      "motion": "lift",
+      "fit": "现场讲机制，需要让听众每次聚焦一个责任时。",
+      "required_fields": [
+        "总方案",
+        "关键角色",
+        "交接步骤",
+        "边界"
+      ],
+      "preview_sections": 2
+    },
+    {
+      "id": "stage-horizon",
+      "name": "阶段愿景",
+      "style": "stage",
+      "mode": "deck",
+      "structure": "decision",
+      "layout": "large direction statement + ascending horizon",
+      "motion": "wipe",
+      "fit": "需要把近期验证与长期方向放在同一视野内时。",
+      "required_fields": [
+        "近期建议",
+        "长期方向",
+        "阶段条件",
+        "限制"
+      ],
+      "preview_sections": 2
+    }
+  ]
+}

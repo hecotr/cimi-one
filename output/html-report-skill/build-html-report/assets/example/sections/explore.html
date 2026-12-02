@@ -1,0 +1,6 @@
+<p class="eyebrow">交互解释 · 设计路径比较</p><h2>改变实现路径，看看需要承担什么。</h2>
+<p class="lead">选择一条路径，查看文档描述的收益与代价。这里演示方案取舍，不模拟已实现能力或量化收益。</p>
+<div class="route-picker screen-only" role="group" aria-label="实现路径"><button type="button" data-route="independent" aria-pressed="true">独立协调层</button><button type="button" data-route="extension" aria-pressed="false">执行器扩展</button><button type="button" data-route="wrapper" aria-pressed="false">命令包装</button></div>
+<div class="split route-result screen-only" aria-live="polite"><div class="panel"><p class="eyebrow">主要收益</p><h3 id="route-title">任务记录保持独立</h3><p id="route-benefit">任务、上下文和交付记录由协调层保存，便于替换执行器。</p></div><aside class="aside-note"><h3>需要承担的代价</h3><p id="route-cost">需要实现最小任务状态和执行适配层。</p><span class="badge" id="route-status">文档建议路径</span></aside></div>
+<div class="print-only"><h3>三条路径的静态对比</h3><p>独立协调层：任务与交付记录独立，代价是自建状态与适配层。执行器扩展：可能减少自建，代价是依赖执行器生命周期和接口。命令包装：容易初步调用，难以独立支撑恢复和统一验收。</p></div>
+<p class="verdict">默认建议：独立协调层 + 执行器适配器。是否采用仍应结合真实接口验证与首版任务。</p>

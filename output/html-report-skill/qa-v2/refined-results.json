@@ -1,0 +1,196 @@
+{
+  "templates": [
+    {
+      "id": "forest-board",
+      "views": [
+        {
+          "viewport": 1440,
+          "section": 0,
+          "issues": []
+        },
+        {
+          "viewport": 1440,
+          "section": 1,
+          "issues": []
+        },
+        {
+          "viewport": 1366,
+          "section": 0,
+          "issues": []
+        },
+        {
+          "viewport": 1366,
+          "section": 1,
+          "issues": []
+        },
+        {
+          "viewport": 390,
+          "section": 0,
+          "issues": []
+        },
+        {
+          "viewport": 390,
+          "section": 1,
+          "issues": []
+        }
+      ],
+      "errors": [],
+      "requests": [],
+      "replayAnimations": 1,
+      "interaction": true,
+      "stopped": true,
+      "reduced": true,
+      "print": {
+        "sections": 2,
+        "hiddenPanels": 0,
+        "overflow": 0
+      },
+      "passed": true
+    },
+    {
+      "id": "forest-journey",
+      "views": [
+        {
+          "viewport": 1440,
+          "section": 0,
+          "issues": []
+        },
+        {
+          "viewport": 1440,
+          "section": 1,
+          "issues": []
+        },
+        {
+          "viewport": 1366,
+          "section": 0,
+          "issues": []
+        },
+        {
+          "viewport": 1366,
+          "section": 1,
+          "issues": []
+        },
+        {
+          "viewport": 390,
+          "section": 0,
+          "issues": []
+        },
+        {
+          "viewport": 390,
+          "section": 1,
+          "issues": []
+        }
+      ],
+      "errors": [],
+      "requests": [],
+      "replayAnimations": 1,
+      "interaction": true,
+      "stopped": true,
+      "reduced": true,
+      "print": {
+        "sections": 2,
+        "hiddenPanels": 0,
+        "overflow": 0
+      },
+      "passed": true
+    },
+    {
+      "id": "blueprint-sequence",
+      "views": [
+        {
+          "viewport": 1440,
+          "section": 0,
+          "issues": []
+        },
+        {
+          "viewport": 1440,
+          "section": 1,
+          "issues": []
+        },
+        {
+          "viewport": 1366,
+          "section": 0,
+          "issues": []
+        },
+        {
+          "viewport": 1366,
+          "section": 1,
+          "issues": []
+        },
+        {
+          "viewport": 390,
+          "section": 0,
+          "issues": []
+        },
+        {
+          "viewport": 390,
+          "section": 1,
+          "issues": []
+        }
+      ],
+      "errors": [],
+      "requests": [],
+      "replayAnimations": 1,
+      "interaction": true,
+      "stopped": true,
+      "reduced": true,
+      "print": {
+        "sections": 2,
+        "hiddenPanels": 0,
+        "overflow": 0
+      },
+      "passed": true
+    },
+    {
+      "id": "stage-spotlight",
+      "views": [
+        {
+          "viewport": 1440,
+          "section": 0,
+          "issues": []
+        },
+        {
+          "viewport": 1440,
+          "section": 1,
+          "issues": []
+        },
+        {
+          "viewport": 1366,
+          "section": 0,
+          "issues": []
+        },
+        {
+          "viewport": 1366,
+          "section": 1,
+          "issues": []
+        },
+        {
+          "viewport": 390,
+          "section": 0,
+          "issues": []
+        },
+        {
+          "viewport": 390,
+          "section": 1,
+          "issues": []
+        }
+      ],
+      "errors": [],
+      "requests": [],
+      "replayAnimations": 1,
+      "interaction": true,
+      "stopped": true,
+      "reduced": true,
+      "print": {
+        "sections": 2,
+        "hiddenPanels": 0,
+        "overflow": 0
+      },
+      "passed": true
+    }
+  ],
+  "views": 24,
+  "filterWorks": true,
+  "modalWorks": true,
+  "passed": true
+}

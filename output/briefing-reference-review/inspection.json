@@ -1,0 +1,687 @@
+{
+  "sections": [
+    {
+      "id": "plan",
+      "title": "方案",
+      "h": 1369
+    },
+    {
+      "id": "tour",
+      "title": "跟着一次 turn 走",
+      "h": 1968
+    },
+    {
+      "id": "model",
+      "title": "核心模型",
+      "h": 1929
+    },
+    {
+      "id": "call",
+      "title": "一次工具调用",
+      "h": 1348
+    },
+    {
+      "id": "labch",
+      "title": "工具门怎么判",
+      "h": 1333
+    },
+    {
+      "id": "derivech",
+      "title": "权限从哪里来",
+      "h": 1430
+    },
+    {
+      "id": "defensech",
+      "title": "方案验证",
+      "h": 1534
+    },
+    {
+      "id": "choices",
+      "title": "为什么这样选",
+      "h": 1029
+    },
+    {
+      "id": "loopch",
+      "title": "控制回路",
+      "h": 1424
+    },
+    {
+      "id": "road",
+      "title": "落地路线",
+      "h": 1176
+    }
+  ],
+  "controls": [
+    {
+      "tag": "INPUT",
+      "text": "",
+      "title": "",
+      "type": "checkbox",
+      "cls": "",
+      "aria": null
+    },
+    {
+      "tag": "INPUT",
+      "text": "",
+      "title": "",
+      "type": "checkbox",
+      "cls": "",
+      "aria": null
+    },
+    {
+      "tag": "INPUT",
+      "text": "",
+      "title": "",
+      "type": "checkbox",
+      "cls": "",
+      "aria": null
+    },
+    {
+      "tag": "INPUT",
+      "text": "",
+      "title": "",
+      "type": "checkbox",
+      "cls": "",
+      "aria": null
+    },
+    {
+      "tag": "INPUT",
+      "text": "",
+      "title": "",
+      "type": "checkbox",
+      "cls": "",
+      "aria": null
+    },
+    {
+      "tag": "INPUT",
+      "text": "",
+      "title": "",
+      "type": "checkbox",
+      "cls": "",
+      "aria": null
+    },
+    {
+      "tag": "BUTTON",
+      "text": "把上下文发给外部模型L2",
+      "title": "",
+      "type": "button",
+      "cls": "act",
+      "aria": null
+    },
+    {
+      "tag": "BUTTON",
+      "text": "把上下文发给内部模型L2",
+      "title": "",
+      "type": "button",
+      "cls": "act",
+      "aria": null
+    },
+    {
+      "tag": "BUTTON",
+      "text": "WebFetch 公网 URLL2",
+      "title": "",
+      "type": "button",
+      "cls": "act on",
+      "aria": null
+    },
+    {
+      "tag": "BUTTON",
+      "text": "WebSearch 查询L2",
+      "title": "",
+      "type": "button",
+      "cls": "act",
+      "aria": null
+    },
+    {
+      "tag": "BUTTON",
+      "text": "读取内网知识库L2",
+      "title": "",
+      "type": "button",
+      "cls": "act",
+      "aria": null
+    },
+    {
+      "tag": "BUTTON",
+      "text": "CRM 新建工单L3",
+      "title": "",
+      "type": "button",
+      "cls": "act",
+      "aria": null
+    },
+    {
+      "tag": "BUTTON",
+      "text": "给客户发邮件L4",
+      "title": "",
+      "type": "button",
+      "cls": "act",
+      "aria": null
+    },
+    {
+      "tag": "BUTTON",
+      "text": "在 Sandbox 运行脚本L1",
+      "title": "",
+      "type": "button",
+      "cls": "act",
+      "aria": null
+    },
+    {
+      "tag": "BUTTON",
+      "text": "把结果返回调用方L2",
+      "title": "",
+      "type": "button",
+      "cls": "act",
+      "aria": null
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "平台边界 · 外部模型：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "禁止",
+      "title": "",
+      "type": "button",
+      "cls": "cell n",
+      "aria": "业务应用边界 · 外部模型：禁止"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "Agent 方案申请 · 外部模型：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "不适用",
+      "title": "",
+      "type": "button",
+      "cls": "cell na",
+      "aria": "用户资源授权 · 外部模型：不适用"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "本次请求限制 · 外部模型：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "平台边界 · 内部模型：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "业务应用边界 · 内部模型：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "Agent 方案申请 · 内部模型：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "不适用",
+      "title": "",
+      "type": "button",
+      "cls": "cell na",
+      "aria": "用户资源授权 · 内部模型：不适用"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "本次请求限制 · 内部模型：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "平台边界 · 公网 Fetch：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "业务应用边界 · 公网 Fetch：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "Agent 方案申请 · 公网 Fetch：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "不适用",
+      "title": "",
+      "type": "button",
+      "cls": "cell na",
+      "aria": "用户资源授权 · 公网 Fetch：不适用"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "禁止",
+      "title": "",
+      "type": "button",
+      "cls": "cell n",
+      "aria": "本次请求限制 · 公网 Fetch：禁止"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "平台边界 · WebSearch：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "业务应用边界 · WebSearch：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "Agent 方案申请 · WebSearch：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "不适用",
+      "title": "",
+      "type": "button",
+      "cls": "cell na",
+      "aria": "用户资源授权 · WebSearch：不适用"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "本次请求限制 · WebSearch：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "平台边界 · Sandbox 执行：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "业务应用边界 · Sandbox 执行：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "Agent 方案申请 · Sandbox 执行：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "不适用",
+      "title": "",
+      "type": "button",
+      "cls": "cell na",
+      "aria": "用户资源授权 · Sandbox 执行：不适用"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "本次请求限制 · Sandbox 执行：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "平台边界 · 内网知识库 · 读：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "业务应用边界 · 内网知识库 · 读：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "Agent 方案申请 · 内网知识库 · 读：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "用户资源授权 · 内网知识库 · 读：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "本次请求限制 · 内网知识库 · 读：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "平台边界 · CRM · 读：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "业务应用边界 · CRM · 读：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "Agent 方案申请 · CRM · 读：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "用户资源授权 · CRM · 读：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "本次请求限制 · CRM · 读：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "平台边界 · CRM · 写：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "业务应用边界 · CRM · 写：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "Agent 方案申请 · CRM · 写：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "禁止",
+      "title": "",
+      "type": "button",
+      "cls": "cell n",
+      "aria": "用户资源授权 · CRM · 写：禁止"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "本次请求限制 · CRM · 写：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "平台边界 · 对外发邮件：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "业务应用边界 · 对外发邮件：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "禁止",
+      "title": "",
+      "type": "button",
+      "cls": "cell n",
+      "aria": "Agent 方案申请 · 对外发邮件：禁止"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "用户资源授权 · 对外发邮件：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "允许",
+      "title": "",
+      "type": "button",
+      "cls": "cell y",
+      "aria": "本次请求限制 · 对外发邮件：允许"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "恢复默认",
+      "title": "",
+      "type": "button",
+      "cls": "btn",
+      "aria": null
+    },
+    {
+      "tag": "BUTTON",
+      "text": "推荐架构",
+      "title": "",
+      "type": "button",
+      "cls": "btn on",
+      "aria": null
+    },
+    {
+      "tag": "BUTTON",
+      "text": "当前实现（据契约 06 推断）",
+      "title": "",
+      "type": "button",
+      "cls": "btn",
+      "aria": null
+    },
+    {
+      "tag": "BUTTON",
+      "text": "只有 Runtime 检查",
+      "title": "",
+      "type": "button",
+      "cls": "btn",
+      "aria": null
+    },
+    {
+      "tag": "BUTTON",
+      "text": "只有网络白名单",
+      "title": "",
+      "type": "button",
+      "cls": "btn",
+      "aria": null
+    },
+    {
+      "tag": "BUTTON",
+      "text": "全部关闭",
+      "title": "",
+      "type": "button",
+      "cls": "btn",
+      "aria": null
+    }
+  ],
+  "errors": [],
+  "mobile": {
+    "viewport": 390,
+    "scrollWidth": 390
+  },
+  "colleague": [
+    {
+      "tag": "SELECT",
+      "id": "themeSelect",
+      "cls": "theme-select",
+      "text": "松柏绿海湾蓝鸢尾靛岩灰蓝麦砂金蔷薇粉"
+    },
+    {
+      "tag": "BUTTON",
+      "id": "viewMode",
+      "cls": "control",
+      "text": "连续阅读"
+    },
+    {
+      "tag": "BUTTON",
+      "id": "fullScreen",
+      "cls": "control full-control",
+      "text": "全屏"
+    },
+    {
+      "tag": "SECTION",
+      "id": "slide-overview",
+      "cls": "slide overview active",
+      "text": "概览01 / 06先用一页，看懂这个项目资料速览助手把散落在手册和常见问题里的信息整理成带出处的回答，让不熟悉资料的人也能快速了解情况。试用中演示状态尚未正式上线2 类演示资料范围产品手册＋常见问题人"
+    },
+    {
+      "tag": "SECTION",
+      "id": "slide-definition",
+      "cls": "slide definition hero",
+      "text": "是什么02 / 06一个虚构的项目，用来演示如何讲清概念把散落的资料变成可查的答案你用日常语言提问，它替你翻找已有资料，再把答案与出处一起整理出来。把它理解成“会查资料的助理”资料仍然来自已有文件。助"
+    },
+    {
+      "tag": "SECTION",
+      "id": "slide-process",
+      "cls": "slide process",
+      "text": "怎么做03 / 06沿着同一条流程，分工完成任务每个环节只解释“拿到什么、做什么、交出什么”，听众就能顺着流程理解。从一个问题，到一份有出处的回答四个角色各做一件事，顺序保持一致01 · 理解问题提问"
+    },
+    {
+      "tag": "SECTION",
+      "id": "slide-value",
+      "cls": "slide value",
+      "text": "有什么价值04 / 06让资料更容易被找到、读懂和复核价值要落到具体的人和动作上：谁少做了什么，又能更容易完成什么。01少花时间翻资料把跨文件的查找工作集中起来，让使用者先看到相关答案，再决定是否深入"
+    },
+    {
+      "tag": "SECTION",
+      "id": "slide-status",
+      "cls": "slide status",
+      "text": "现状如何05 / 06把关注度、进展和已验证能力分开讲下面的数据仅为排版示意。真实汇报应注明来源、统计日期和测试范围。模拟资料量20 份虚构示例，不代表实测模拟体验人数5 人仅展示数字卡片版式演示阶段"
+    },
+    {
+      "tag": "SECTION",
+      "id": "slide-limits",
+      "cls": "slide limits",
+      "text": "有什么缺陷06 / 06有帮助，也有需要认真面对的边界限制要说明“为什么做不到、会带来什么影响”，让听众知道结论该用到哪里。01找到的资料可能不全遗漏的文档、不同版本的说明或未被索引的内容，都可能让回"
+    },
+    {
+      "tag": "BUTTON",
+      "id": "notesButton",
+      "cls": "control",
+      "text": "讲稿"
+    },
+    {
+      "tag": "BUTTON",
+      "id": "sourcesButton",
+      "cls": "control",
+      "text": "来源"
+    },
+    {
+      "tag": "BUTTON",
+      "id": "printButton",
+      "cls": "control",
+      "text": "打印"
+    },
+    {
+      "tag": "BUTTON",
+      "id": "previous",
+      "cls": "",
+      "text": "←"
+    },
+    {
+      "tag": "BUTTON",
+      "id": "next",
+      "cls": "",
+      "text": "→"
+    },
+    {
+      "tag": "BUTTON",
+      "id": "closeNotes",
+      "cls": "close-button",
+      "text": "关闭"
+    },
+    {
+      "tag": "BUTTON",
+      "id": "closeReferences",
+      "cls": "close-button",
+      "text": "关闭"
+    }
+  ]
+}

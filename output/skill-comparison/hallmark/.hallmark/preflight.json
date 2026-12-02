@@ -1,0 +1,17 @@
+{
+  "scanned": "2026-11-16",
+  "findings": {
+    "product": "README and design baseline, not runnable",
+    "brand": "No approved logo or design system supplied",
+    "framework": "Standalone report"
+  },
+  "preserve": [
+    "confirmed direction",
+    "design-stage boundary"
+  ],
+  "introduce": [
+    "Blueprint tokens",
+    "proposed architecture diagram",
+    "native render checks"
+  ]
+}

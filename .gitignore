@@ -1,0 +1,22 @@
+# Installed dependencies and generated caches
+node_modules/
+.pnpm-store/
+.vite/
+.parcel-cache/
+dist/
+*.tsbuildinfo
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local configuration and machine state
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+/.hallmark/salt
+
+# Original prototype archive contains installed dependencies and build output
+/CimiOne-main.zip

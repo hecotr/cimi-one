@@ -1,0 +1,137 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Super-Agent 汇报</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600&family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500&family=Manrope:wght@700&display=swap"><style>/* ===========================================
+   FIXED 16:9 STAGE: MANDATORY BASE STYLES
+   Include this ENTIRE file in every presentation.
+   Slides are authored at 1920×1080 and scaled as a whole.
+   =========================================== */
+
+/* 1. Lock the browser viewport */
+html,
+body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    overflow: hidden;
+    background: var(--stage-bg, #000);
+}
+
+/* 2. Full-window deck viewport */
+.deck-viewport {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    background: var(--stage-bg, #000);
+}
+
+/* 3. Fixed 16:9 design canvas.
+   JavaScript sets transform: translate(...) scale(...). */
+.deck-stage {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 1920px;
+    height: 1080px;
+    overflow: hidden;
+    transform-origin: 0 0;
+    background: var(--slide-bg, #fff);
+}
+
+/* 4. Slides stack inside the fixed stage.
+   Content must be laid out at 1920×1080, not reflowed per device. */
+.slide {
+    position: absolute;
+    inset: 0;
+    width: 1920px;
+    height: 1080px;
+    overflow: hidden;
+    display: block;
+    visibility: hidden;
+    opacity: 0;
+    pointer-events: none;
+    background: var(--slide-bg, #fff);
+}
+
+.slide.active,
+.slide.visible {
+    visibility: visible;
+    opacity: 1;
+    pointer-events: auto;
+    z-index: 1;
+}
+
+/* 5. Keep media inside authored slide bounds */
+img,
+video,
+canvas,
+svg {
+    max-width: 100%;
+    max-height: 100%;
+}
+
+/* 6. Presentation chrome stays outside the slide design system */
+.deck-controls {
+    position: fixed;
+    left: 50%;
+    bottom: 22px;
+    transform: translateX(-50%);
+    z-index: 1000;
+}
+
+/* 7. Print one fixed-size slide per page */
+@media print {
+    html,
+    body {
+        width: 1920px;
+        height: auto;
+        overflow: visible;
+        background: #fff;
+    }
+
+    .deck-viewport {
+        position: static;
+        overflow: visible;
+        background: #fff;
+    }
+
+    .deck-stage {
+        position: static;
+        width: auto;
+        height: auto;
+        transform: none !important;
+        background: none;
+    }
+
+    .slide {
+        position: relative;
+        display: block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        pointer-events: auto !important;
+        width: 1920px;
+        height: 1080px;
+        break-after: page;
+        page-break-after: always;
+    }
+
+    .slide:last-child {
+        break-after: auto;
+        page-break-after: auto;
+    }
+
+    .deck-controls {
+        display: none !important;
+    }
+}
+
+/* 8. Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.2s !important;
+    }
+}
+
+:root{--stage-bg:#e3e4e2;--slide-bg:#fbfaf7;--ink:#222528;--muted:#646b71;--accent:#a32131;--line:#bfc4c6;--body:"Noto Sans SC","Source Han Sans SC",sans-serif;--display:"Noto Serif SC","Source Han Serif SC",serif}
+*{box-sizing:border-box;margin:0}body{font-family:var(--body);color:var(--ink)}.slide{padding:70px 100px}.mast{display:flex;justify-content:space-between;font-size:25px;padding-bottom:25px;border-bottom:2px solid var(--line)}h1{font:600 112px/1.3 var(--display);letter-spacing:0;margin:90px 0 38px;max-width:1650px}.lede{font-size:34px;line-height:1.8;max-width:1400px;color:var(--muted)}.triad{display:grid;grid-template-columns:repeat(3,1fr);gap:45px;margin-top:65px}.triad div{border-top:6px solid var(--accent);padding-top:22px}.triad b{font-size:36px;display:block;margin-bottom:12px}.triad p{font-size:26px;color:var(--muted);line-height:1.7}.foot{position:absolute;bottom:60px;left:100px;right:100px;font-size:23px;border-top:2px solid var(--line);padding-top:20px;display:flex;justify-content:space-between;color:var(--muted)}.blue{--stage-bg:#e0dfd0;--slide-bg:#fdfae7;--ink:#171717;--muted:#606069;--accent:#1e2bfa;--line:#cdcdf4;--display:"Space Grotesk","Noto Sans SC",sans-serif;--body:"Inter","Noto Sans SC",sans-serif}.blue h1{font-size:120px;max-width:1600px;margin-top:82px;color:var(--accent)}.blue .triad div{background:rgba(30,43,250,.04);border:2px solid rgba(30,43,250,.2);border-radius:14px;padding:25px}.green{--stage-bg:#081e26;--slide-bg:#0e3440;--ink:#eef3e9;--muted:#c2d5d6;--accent:#d3e995;--line:#65878d;--display:"Manrope","Noto Sans SC",sans-serif}.green h1{font-weight:700;font-size:108px;max-width:1100px;margin-top:85px}.green .lede{max-width:1120px}.green .triad{grid-template-columns:1fr;position:absolute;right:100px;top:210px;width:390px;gap:35px;margin:0}.green .triad b{font-size:34px}.green .triad p{font-size:25px}.green .triad div{border-top:2px solid var(--line)}a:focus-visible,button:focus-visible{outline:4px solid var(--accent);outline-offset:5px}@media(prefers-reduced-motion:no-preference){h1{animation:settle .4s ease-out}@keyframes settle{from{opacity:.7;transform:translateY(10px)}to{opacity:1;transform:none}}}
+</style></head><body class="blue"><div class="deck-viewport"><main id="deckStage" class="deck-stage"><section class="slide active visible"><header class="mast"><span>Cimi Super-Agent</span><span>产品方向与首版验证 / 2026.11.16</span></header><h1>一个目标。一个入口。<br>一条完整工作链路。</h1><p class="lede">建议以 OpenCode 为默认执行器，先验证任务识别、执行、验收与中断恢复。</p><div class="triad"><div><b>减少协调工作</b><p>用户不必手工选项目、拼资料、管理执行会话。</p></div><div><b>首版聚焦研发</b><p>从真实任务出发，用变更与验证证据判断结果。</p></div><div><b>当前处于设计</b><p>默认执行器已选定，接口与恢复能力待验证。</p></div></div><footer class="foot"><span>建议：先选定首个任务、资源边界与验收结果</span><span>01</span></footer></section></main></div><script>(()=>{const stage=document.getElementById('deckStage');function fit(){const s=Math.min(innerWidth/1920,innerHeight/1080);stage.style.transform='translate('+((innerWidth-1920*s)/2)+'px,'+((innerHeight-1080*s)/2)+'px) scale('+s+')';}addEventListener('resize',fit);fit();})();</script></body></html>

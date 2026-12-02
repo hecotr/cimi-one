@@ -1,0 +1,25 @@
+{
+  "summary": {
+    "fails": 0,
+    "reflex": 1,
+    "warns": 0,
+    "waived": 0,
+    "rejected": 0,
+    "answered": 0,
+    "dismissed": 0,
+    "notes": 0,
+    "files": 1,
+    "render": "ran"
+  },
+  "findings": [
+    {
+      "gate": "79",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "hero.html",
+      "line": 1,
+      "evidence": "[1440px] 444px of nothing between the hero's last content (y 456) and the fold",
+      "fix": "Centre the content in the screen and grow the visual or the head (layout.md § 6); never fill it with copy"
+    }
+  ]
+}

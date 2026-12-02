@@ -1,0 +1,20 @@
+[
+  {
+    "case": "unknown-source",
+    "rejected": true,
+    "reason": "Unknown source in section summary"
+  },
+  {
+    "case": "duplicate-section",
+    "rejected": true,
+    "reason": "Invalid, duplicate or reserved section id: summary"
+  },
+  {
+    "case": "metadata-and-note-escaping",
+    "passed": true
+  },
+  {
+    "case": "skill-reference-links",
+    "passed": true
+  }
+]

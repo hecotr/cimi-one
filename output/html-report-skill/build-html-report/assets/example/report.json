@@ -1,0 +1,48 @@
+{
+  "title": "Super Agent｜首版方案汇报",
+  "subtitle": "依据 2026-11-09 设计材料 · 当前能力不作为已实现声明",
+  "mode": "brief",
+  "structure": "decision",
+  "styles": [
+    "paper",
+    "forest",
+    "editorial"
+  ],
+  "recommendation": "材料重点是首版做什么、为什么选择这条实现路径。采用一页简报与决策结构，首屏给出建议和边界，其余证据按需展开。",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Super-Agent 产品与执行器设计基线",
+      "location": "设计基线 · 已确认方向、实现路径与验证场景",
+      "as_of": "2026-11-09"
+    }
+  ],
+  "custom_css": "custom.css",
+  "sections": [
+    {
+      "id": "summary",
+      "title": "先看结论",
+      "file": "sections/summary.html",
+      "notes": "先解释统一入口给用户带来的工作变化，再说明首版只验证研发任务。提醒听众材料仍是设计，不代表能力已经交付。",
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "options",
+      "title": "方案取舍",
+      "file": "sections/options.html",
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "proof",
+      "title": "如何验证",
+      "file": "sections/proof.html",
+      "sources": [
+        "S1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "n": 1,
+    "file": "01-cover.html",
+    "w": 1920,
+    "h": 1080,
+    "minFont": 20,
+    "clipped": []
+  },
+  {
+    "n": 1,
+    "file": "02-proof.html",
+    "w": 1920,
+    "h": 1080,
+    "minFont": 20,
+    "clipped": []
+  },
+  {
+    "n": 1,
+    "nav": "pass",
+    "overview": "overview"
+  },
+  {
+    "n": 2,
+    "file": "01-cover.html",
+    "w": 1920,
+    "h": 1080,
+    "minFont": 20,
+    "clipped": []
+  },
+  {
+    "n": 2,
+    "file": "02-responsibility.html",
+    "w": 1920,
+    "h": 1080,
+    "minFont": 20,
+    "clipped": []
+  },
+  {
+    "n": 2,
+    "nav": "pass",
+    "overview": "overview"
+  },
+  {
+    "n": 3,
+    "file": "01-cover.html",
+    "w": 1920,
+    "h": 1080,
+    "minFont": 20,
+    "clipped": []
+  },
+  {
+    "n": 3,
+    "file": "02-continuity.html",
+    "w": 1920,
+    "h": 1080,
+    "minFont": 20,
+    "clipped": []
+  },
+  {
+    "n": 3,
+    "nav": "pass",
+    "overview": "overview"
+  },
+  {
+    "consoleErrors": []
+  }
+]

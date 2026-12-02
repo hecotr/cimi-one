@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "installed": "C:\\Users\\hector.he\\.codex\\skills\\build-html-report",
+  "archive": "D:\\cc\\cimi-super-agent\\output\\html-report-skill\\build-html-report.zip",
+  "files": 91,
+  "templates": 18,
+  "styles": 6,
+  "modes": 4,
+  "example_sections": 36,
+  "gallery": "D:\\cc\\cimi-super-agent\\output\\html-report-skill\\template-library\\index.html",
+  "archive_bytes": 112634,
+  "sha256": "06a3c2e164ed141495acfd4b8f46e052c421d8518276532b127b090365636cf9",
+  "qa": {
+    "template_views": 108,
+    "refined_views": 24,
+    "motion_detail": true
+  },
+  "previous_package": "D:\\cc\\cimi-super-agent\\output\\html-report-skill\\build-html-report-v1-backup.zip"
+}

@@ -1,0 +1,94 @@
+{
+  "audience": "管理者",
+  "purpose": "介绍 Super Agent 的首版方向与实现建议",
+  "snapshot": "2026-11-09",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Super-Agent 产品与执行器设计基线",
+      "location": "设计基线 · 已确认方向、实现路径与验证场景",
+      "as_of": "2026-11-09"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "第一版先验证软件研发完整链路",
+      "status": "confirmed",
+      "source_ids": [
+        "S1"
+      ],
+      "locator": "第一节"
+    },
+    {
+      "id": "C2",
+      "text": "建议独立协调层加执行器适配器",
+      "status": "proposal",
+      "source_ids": [
+        "S1"
+      ],
+      "locator": "第三节"
+    },
+    {
+      "id": "C3",
+      "text": "接口与恢复能力尚待验证",
+      "status": "unknown",
+      "source_ids": [
+        "S1"
+      ],
+      "locator": "第七节"
+    }
+  ],
+  "choices": {
+    "mode": {
+      "value": "brief",
+      "origin": "recommended",
+      "reason": "首屏独立回应管理者最关心的结论"
+    },
+    "structure": {
+      "value": "decision",
+      "origin": "recommended",
+      "reason": "文档有实现路径比较和首版建议"
+    },
+    "styles": {
+      "value": [
+        "paper",
+        "forest",
+        "editorial"
+      ],
+      "origin": "explicit",
+      "reason": "按用户要求提供独立风格版本比较"
+    }
+  },
+  "outline": [
+    {
+      "question": "先做什么",
+      "takeaway": "先验证一条研发任务链路",
+      "evidence": [
+        "C1",
+        "C3"
+      ],
+      "form": "summary"
+    },
+    {
+      "question": "为什么这样选",
+      "takeaway": "独立保存任务和交付记录",
+      "evidence": [
+        "C2"
+      ],
+      "form": "comparison"
+    },
+    {
+      "question": "怎样知道成立",
+      "takeaway": "用真实任务验证完整链路",
+      "evidence": [
+        "C3"
+      ],
+      "form": "flow"
+    }
+  ],
+  "unresolved": [
+    "OpenCode 的具体版本和程序化接口",
+    "第一条真实任务和验收标准"
+  ]
+}

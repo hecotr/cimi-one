@@ -1,0 +1,23 @@
+const fs=require('node:fs'),{pathToFileURL}=require('node:url');
+const {chromium}=require('C:/Users/hector.he/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+(async()=>{
+const b=await chromium.launch({headless:true,executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe'});
+const p=await b.newPage({viewport:{width:1440,height:1000},reducedMotion:'no-preference'});
+const url=pathToFileURL('D:/cc/cimi-super-agent/output/html-report-skill/template-library/blueprint-sequence/dist/report-blueprint.html').href;
+await p.goto(url);await p.locator('.chapter-nav a').nth(1).click();await p.waitForTimeout(900);
+const group=p.locator('[data-sequence]');const initial=await group.locator('.scene-marker').evaluate(e=>getComputedStyle(e).cx);
+await group.locator('[data-step-to]').last().click();await p.waitForTimeout(110);
+const during=await group.locator('.scene-marker').evaluate(e=>getComputedStyle(e).cx);
+await p.waitForTimeout(700);
+const final=await group.locator('.scene-marker').evaluate(e=>getComputedStyle(e).cx);
+const focused=await group.locator('.scene-node.is-focused').getAttribute('data-map-node');
+await p.screenshot({path:'D:/cc/cimi-super-agent/output/html-report-skill/qa-v2/sequence-final.png'});
+await p.emulateMedia({reducedMotion:'reduce'});await group.locator('[data-step-to]').first().click();
+const reduced=await group.locator('.scene-marker').evaluate(e=>({cx:getComputedStyle(e).cx,animations:document.getAnimations().filter(a=>a.playState==='running').length}));
+await p.goto(pathToFileURL('D:/cc/cimi-super-agent/output/html-report-skill/template-library/index.html').href);await p.setViewportSize({width:390,height:844});
+const galleryOverflow=await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2);
+await p.locator('[data-filter="stage"]').click();const galleryCount=await p.locator('article:visible').count();
+const plain=await b.newPage({javaScriptEnabled:false});await plain.goto(url);const noJsPanels=await plain.locator('[data-step-panel]:visible').count();
+const result={initial,during,final,focused,reduced,galleryOverflow,galleryCount,noJsPanels,passed:initial==='80px'&&during!==initial&&during!==final&&final==='830px'&&focused==='s4'&&reduced.cx==='80px'&&reduced.animations===0&&!galleryOverflow&&galleryCount===3&&noJsPanels===4};
+fs.writeFileSync('D:/cc/cimi-super-agent/output/html-report-skill/qa-v2/motion-detail.json',JSON.stringify(result,null,2));console.log(JSON.stringify(result));await b.close();process.exitCode=result.passed?0:1;
+})().catch(e=>{console.error(e);process.exitCode=2});

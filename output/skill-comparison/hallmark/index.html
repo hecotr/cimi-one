@@ -1,0 +1,62 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Super-Agent 的任务记录、可替换执行器与首版验证建议。"><title>Super-Agent / 任务贯穿执行与交付</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600&family=IBM+Plex+Sans:wght@400;500&family=Noto+Sans+SC:wght@400;500;600&display=swap"><style>/* Hallmark · shape: Map / Diagram · genre: modern-minimal · theme: Blueprint (deal 3/3) · job: review · draw: 95f65e
+ * hero: Banner · nav: slab · footer: colophon block · imagery: real proposed system diagram · signature: persistent task above replaceable executors · blueprint: cyanotype
+ * axes: mid/geometric-sans/neutral · posture: drenched · contrast: native render checked · fold: native render checked · v2.0.0 */
+/* Hallmark · hero-review: subagent, 3 resolved · finish-review: subagent, 3 resolved */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: material, diagram taken only from actual proposed responsibilities */
+:root {
+  color-scheme: light;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem); --text-display: clamp(2.75rem, 5vw + 1rem, 5.25rem);
+  --text-section: clamp(2rem, 2.5vw + 1rem, 3.5rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+  --color-paper: oklch(35% 0.105 256); --color-paper-2: oklch(31% 0.10 257); --color-paper-3: oklch(26.5% 0.095 258);
+  --color-ink: oklch(97% 0.012 240); --color-ink-2: oklch(90% 0.025 242); --color-muted: oklch(80% 0.045 244);
+  --color-rule: oklch(93% 0.02 240 / 0.85); --color-rule-2: oklch(93% 0.02 240 / 0.32);
+  --color-grid: oklch(97% 0.01 240 / 0.09); --color-grid-2: oklch(97% 0.01 240 / 0.2);
+  --color-accent: oklch(97% 0.012 240); --color-accent-ink: oklch(33% 0.105 256); --color-focus: oklch(97% 0.012 240);
+  --font-display: "Chakra Petch", ui-sans-serif, sans-serif; --font-body: "IBM Plex Sans", ui-sans-serif, sans-serif;
+  --font-outlier: "IBM Plex Mono", ui-monospace, monospace;
+  --radius-card: 0; --radius-pill: 0; --rule-hair: 1px; --rule-heavy: 2px; --shadow-card: none;
+  --tracking-display: -0.012em; --display-weight: 600; --sheet-inset: 20px; --tick: 14px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { scrollbar-color: var(--color-muted) var(--color-paper); scroll-padding-top: var(--space-3xl); }
+body { margin: 0; background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body); font-size: var(--text-md); line-height: 1.55; -webkit-font-smoothing: antialiased; caret-color: var(--color-accent); }
+::selection { background: color-mix(in oklab, var(--color-accent) 22%, transparent); color: var(--color-ink); }
+:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.16em; }
+h1, h2, h3 { margin: 0; font-family: var(--font-display); font-weight: var(--display-weight, 700); font-synthesis: none; letter-spacing: var(--tracking-display); line-height: 1.05; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+h1 { max-width: 20ch; font-size: var(--text-display); } h2 { max-width: 30ch; font-size: var(--text-section); } h3 { max-width: 40ch; font-size: var(--text-title); line-height: 1.2; }
+.lead { font-size: var(--text-lead); line-height: 1.45; max-width: 52ch; }
+p { margin: 0; text-wrap: pretty; }
+p:not([class]) { max-width: 65ch; }
+img, video { max-width: 100%; height: auto; display: block; }
+svg { display: block; }
+[hidden] { display: none !important; }
+button, input, select, textarea { font: inherit; }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); box-sizing: border-box; }
+.num, .figure, td.num { font-variant-numeric: tabular-nums; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+[data-slot] { position: relative; overflow: hidden; background: linear-gradient(160deg, var(--color-paper-2, var(--color-paper)), var(--color-paper-3, var(--color-paper))); }
+[data-slot] > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; }
+[data-slot]:has(> img) > :not(img):not([data-keep]) { display: none !important; }
+@media (max-width: 60rem) { :root { --gutter: 24px; --section-gap-s: 80px; --section-gap: 96px; --section-gap-l: 120px; } }
+@media (max-width: 40rem) { :root { --gutter: 16px; --section-gap-s: 56px; --section-gap: 72px; --section-gap-l: 96px; --gap-columns: 16px; } }
+@media (prefers-reduced-motion: reduce) { *:not(.keep-motion), *:not(.keep-motion)::before, *:not(.keep-motion)::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; } }
+/* photographs: duotone paper-3 ink con=30 exp=-10 */
+[data-slot]:has(> img) { isolation: isolate; background: var(--color-ink); outline: 1px solid color-mix(in oklab, var(--color-ink) 8%, transparent); outline-offset: -1px; }
+[data-slot] > img { z-index: 0; filter: grayscale(1) contrast(1.3) brightness(0.9); mix-blend-mode: multiply; }
+[data-slot]:has(> img)::before { content: ""; position: absolute; inset: 0; z-index: 1; background: var(--color-paper-3); mix-blend-mode: lighten; pointer-events: none; }
+
+:root{--font-display:"Chakra Petch","Noto Sans SC",sans-serif;--font-body:"IBM Plex Sans","Noto Sans SC",sans-serif;--line-zh:1.3}
+html{scroll-behavior:smooth}body{font-synthesis:none}h1,h2{line-height:var(--line-zh)}h1{font-size:clamp(2.25rem,4.5vw,4.25rem);max-width:20em}h2{font-size:var(--text-section)}h3{font-size:var(--text-title)}.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:var(--space-lg);background:var(--color-paper-3)}.nav .container{display:flex;align-items:center;justify-content:space-between;gap:var(--space-lg)}.nav a{font-size:var(--text-sm)}.nav b{font-family:var(--font-display);font-size:var(--text-lg);font-weight:600}.hero + .chapter{padding-top:var(--space-xl)}.hero{padding-block:var(--space-2xl);min-height:490px;display:flex;align-items:center}.hero .container{display:grid;gap:var(--space-lg)}.hero .lead{max-width:60ch;line-height:1.7}.hero a{font-size:var(--text-md);width:fit-content}.chapter{padding-block:var(--section-gap-s)}.chapter h2{margin-bottom:var(--space-2xl)}.term{white-space:nowrap}.diagram{outline:1px solid var(--color-rule-2);outline-offset:-6px;border:1px solid var(--color-rule);padding:var(--space-xl);display:grid;gap:var(--space-lg)}.coord{padding-bottom:var(--space-lg);border-bottom:2px solid var(--color-rule);display:grid;grid-template-columns:1fr 1.4fr;gap:var(--gap-columns);align-items:center}.coord p{max-width:65ch;line-height:1.7}.coord h3{font-size:var(--text-2xl)}.branches{display:grid;grid-template-columns:1.2fr 1fr;gap:var(--gap-columns)}.branches article{padding-block:var(--space-lg)}.branches h3{margin-bottom:var(--space-md)}.branches p{line-height:1.7;color:var(--color-ink-2)}.diagram figcaption{padding-top:var(--space-lg);border-top:1px solid var(--color-rule-2);font-size:var(--text-sm);color:var(--color-muted)}.chapter.alt{background:var(--color-paper-2)}.register{width:100%;border-collapse:collapse;table-layout:fixed}.register th,.register td{text-align:left;padding:var(--space-lg);border-top:1px solid var(--color-rule-2);vertical-align:top;font-size:var(--text-md);line-height:1.7;overflow-wrap:break-word}.register th{font-size:var(--text-sm);font-weight:500;color:var(--color-muted)}.register th:first-child{width:24%}.register td:first-child{font-weight:500}.register thead tr{border-bottom:2px solid var(--color-rule)}.questions{display:grid;grid-template-columns:1fr 1.4fr;gap:var(--gap-columns)}.questions h2{margin-bottom:var(--space-xl)}.questions ol{margin:0;padding-left:var(--space-lg)}.questions li{padding-block:var(--space-lg);border-top:1px solid var(--color-rule-2);padding-left:var(--space-sm)}.questions li strong{font-weight:500;display:block;font-size:var(--text-title);margin-bottom:var(--space-sm)}.questions li p{max-width:65ch;color:var(--color-ink-2)}footer{padding-block:var(--space-2xl);border-top:1px solid var(--color-rule-2);font-size:var(--text-sm);color:var(--color-muted)}footer p{margin-top:var(--space-md)}a:hover{text-decoration:none}a:active{opacity:.75}a:focus-visible{outline:3px solid var(--color-focus);outline-offset:4px}@media(max-width:60rem){.coord,.branches,.questions{grid-template-columns:minmax(0,1fr)}.hero{min-height:0;padding-block:var(--space-xl)}.diagram{padding:var(--space-lg)}.chapter h2{margin-bottom:var(--space-xl)}.register th,.register td{padding:var(--space-sm);font-size:var(--text-sm)}.register th:first-child{width:32%}.nav .container{flex-wrap:wrap;padding-block:var(--space-md)}h1{font-size:clamp(2rem,6vw,3.5rem)}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{.nav a{display:none}.hero{min-height:0}.chapter{padding-block:var(--space-xl)}tr,figure,li{break-inside:avoid}}
+</style></head><body><nav class="nav" aria-label="汇报导航"><div class="container"><b>Cimi Super-Agent</b><a href="../index.html">五份 Skill 对比</a></div></nav><main><section class="hero"><div class="container"><h1>建议让任务记录<br>贯穿执行与交付。</h1><p class="lead">建议任务记录持续保留，执行器按需替换；首版先验证研发，当前处于设计。</p><a href="#decide">查看本次决策建议</a></div></section><section class="chapter" id="architecture"><div class="container"><h2>任务持续存在，<span class="term">执行器</span>按需调用。</h2><figure class="diagram" aria-label="拟议责任架构：Super-Agent管理目标与验收，下接独立任务记录和可替换执行器"><div class="coord"><h3>Super-Agent</h3><p>理解目标，组织上下文，安排执行，处理反馈，核验结果。</p></div><div class="branches"><article><h3>独立任务记录</h3><p>保存目标、验收条件、资源引用、产物和进度。任务可关联零个、一个或多个项目。</p></article><article><h3>可替换<span class="term">执行器</span></h3><p>首版默认 OpenCode。其他执行器的真实接入范围，按接口与集成验证确定。</p></article></div><figcaption>责任划分与独立协调层属于架构建议，尚未实现。</figcaption></figure></div></section>
+<section class="chapter alt"><div class="container"><h2>一次工作，留下可复核的依据。</h2><table class="register"><thead><tr><th scope="col">任务阶段</th><th scope="col">建议保留的依据</th><th scope="col">用户关注</th></tr></thead><tbody><tr><td>目标澄清</td><td>工作目标、资源范围与验收条件</td><td>要交付什么</td></tr><tr><td>具体执行</td><td>实际执行器、执行标识与进展</td><td>现在做到哪里</td></tr><tr><td>结果核验</td><td>真实变更、检查结果与未解决项</td><td>凭什么判断完成</td></tr><tr><td>继续与恢复</td><td>修改反馈、产物现状与状态核对</td><td>如何继续推进</td></tr></tbody></table></div></section>
+<section class="chapter"><div class="container"><h2>先验证研发任务的执行、核验与恢复。</h2><table class="register"><thead><tr><th scope="col">首版聚焦</th><th scope="col">验收时应看到</th></tr></thead><tbody><tr><td>识别与执行</td><td>不预选项目，系统在授权范围内识别资源并完成任务。</td></tr><tr><td>产物与验证</td><td>拿出真实变更与检查证据，明确失败和未验证部分。</td></tr><tr><td>跟进与恢复</td><td>同一入口提出修改，中断后核对进度再恢复。</td></tr></tbody></table></div></section>
+<section class="chapter alt" id="decide"><div class="container questions"><h2>本次建议，<br>先确认验证边界。</h2><ol><li><strong>选定真实任务</strong><p>从已有软件中选一个修改，明确验收结果。</p></li><li><strong>确认资源条件</strong><p>确定入口、运行位置、可访问范围与既有授权。</p></li><li><strong>验证执行能力</strong><p>核实 OpenCode 版本、接口、交互与恢复能力，再形成范围和排期。</p></li></ol></div></section></main><footer><div class="container"><a href="../../../docs/plans/2026-11-09-super-agent-design.md">阅读产品与执行器设计基线</a><p>材料依据：仓库说明与 2026-11-09 设计基线。汇报整理于 2026-11-16。</p></div></footer></body></html>

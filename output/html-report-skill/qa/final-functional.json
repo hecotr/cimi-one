@@ -1,0 +1,51 @@
+{
+  "firstScreen": [
+    {
+      "style": "paper",
+      "bottom": 615.828125,
+      "footer": 704
+    },
+    {
+      "style": "forest",
+      "bottom": 611.828125,
+      "footer": 704
+    },
+    {
+      "style": "editorial",
+      "bottom": 612.828125,
+      "footer": 704
+    }
+  ],
+  "interaction": {
+    "routeSelection": true,
+    "deckControls": true
+  },
+  "gallery": [
+    {
+      "mode": "brief",
+      "count": 3
+    },
+    {
+      "mode": "deck",
+      "count": 2
+    },
+    {
+      "mode": "report",
+      "count": 2
+    },
+    {
+      "mode": "atlas",
+      "count": 1
+    }
+  ],
+  "pdf": [
+    "D:/cc/cimi-super-agent/output/html-report-skill/qa/brief-editorial/print.pdf",
+    "D:/cc/cimi-super-agent/output/html-report-skill/qa/brief-forest/print.pdf",
+    "D:/cc/cimi-super-agent/output/html-report-skill/qa/brief-paper/print.pdf",
+    "D:/cc/cimi-super-agent/output/html-report-skill/qa/deck-paper/print.pdf",
+    "D:/cc/cimi-super-agent/output/html-report-skill/qa/deck-stage/print.pdf",
+    "D:/cc/cimi-super-agent/output/html-report-skill/qa/report-editorial/print.pdf",
+    "D:/cc/cimi-super-agent/output/html-report-skill/qa/report-minimal/print.pdf",
+    "D:/cc/cimi-super-agent/output/html-report-skill/qa/atlas-blueprint/print.pdf"
+  ]
+}

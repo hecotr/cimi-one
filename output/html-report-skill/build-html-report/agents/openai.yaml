@@ -1,0 +1,6 @@
+interface:
+  display_name: "HTML 汇报生成"
+  short_description: "按文档推荐展示模式与叙事结构，生成多种风格、结论先行的离线 HTML 汇报"
+  default_prompt: "用 $build-html-report 根据我的文档推荐模式和结构，生成适合老板阅读的 HTML 汇报。"
+policy:
+  allow_implicit_invocation: true

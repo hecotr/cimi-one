@@ -1,0 +1,44 @@
+[
+  {
+    "n": 1,
+    "file": "01-cover.html",
+    "w": 1920,
+    "h": 1080,
+    "text": 214
+  },
+  {
+    "n": 1,
+    "file": "02-proof.html",
+    "w": 1920,
+    "h": 1080,
+    "text": 295
+  },
+  {
+    "n": 2,
+    "file": "01-cover.html",
+    "w": 1920,
+    "h": 1080,
+    "text": 301
+  },
+  {
+    "n": 2,
+    "file": "02-responsibility.html",
+    "w": 1920,
+    "h": 1080,
+    "text": 274
+  },
+  {
+    "n": 3,
+    "file": "01-cover.html",
+    "w": 1920,
+    "h": 1080,
+    "text": 234
+  },
+  {
+    "n": 3,
+    "file": "02-continuity.html",
+    "w": 1920,
+    "h": 1080,
+    "text": 342
+  }
+]

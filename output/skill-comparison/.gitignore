@@ -1,0 +1,5 @@
+skills/
+tooling/
+web-artifacts-builder/node_modules/
+web-artifacts-builder/.parcel-cache/
+web-artifacts-builder/dist/

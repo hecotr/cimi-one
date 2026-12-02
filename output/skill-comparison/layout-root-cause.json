@@ -1,0 +1,90 @@
+{
+  "slides": [
+    {
+      "active": false,
+      "opacity": "1",
+      "transition": "0.2s",
+      "visibility": "visible"
+    },
+    {
+      "active": true,
+      "opacity": "0",
+      "transition": "0.2s",
+      "visibility": "hidden"
+    },
+    {
+      "active": false,
+      "opacity": "0",
+      "transition": "0.2s",
+      "visibility": "hidden"
+    },
+    {
+      "active": false,
+      "opacity": "0",
+      "transition": "0.2s",
+      "visibility": "hidden"
+    },
+    {
+      "active": false,
+      "opacity": "0",
+      "transition": "0.2s",
+      "visibility": "hidden"
+    },
+    {
+      "active": false,
+      "opacity": "0",
+      "transition": "0.2s",
+      "visibility": "hidden"
+    },
+    {
+      "active": false,
+      "opacity": "0",
+      "transition": "0.2s",
+      "visibility": "hidden"
+    },
+    {
+      "active": false,
+      "opacity": "0",
+      "transition": "0.2s",
+      "visibility": "hidden"
+    }
+  ],
+  "margins": [
+    {
+      "selector": ".mast",
+      "paddingLeft": "48px",
+      "paddingRight": "48px",
+      "left": 0
+    },
+    {
+      "selector": ".argument",
+      "paddingLeft": "0px",
+      "paddingRight": "0px",
+      "left": 0
+    },
+    {
+      "selector": ".roles",
+      "paddingLeft": "0px",
+      "paddingRight": "0px",
+      "left": 0
+    },
+    {
+      "selector": ".faq",
+      "paddingLeft": "0px",
+      "paddingRight": "0px",
+      "left": 0
+    },
+    {
+      "selector": ".next",
+      "paddingLeft": "0px",
+      "paddingRight": "0px",
+      "left": 0
+    },
+    {
+      "selector": ".source",
+      "paddingLeft": "0px",
+      "paddingRight": "0px",
+      "left": 0
+    }
+  ]
+}

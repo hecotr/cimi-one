@@ -1,0 +1,31 @@
+/* Keep the optional five-day walkthrough in the selected visual language. */
+html[data-design=focus] .week-workspace {
+  --color-canvas:#f1f1f5;--color-panel:#fff;--color-cimi:#5e50a3;--color-cimi-soft:#eeebfa;
+  --color-line:#dfdfe7;--color-ink:#292832;--color-fill:#f3f3f6;
+}
+html[data-design=folio] .week-workspace {
+  --color-canvas:#edeee4;--color-panel:#fcfaf4;--color-ink:#29362d;--color-ink-2:#4c5b4f;--color-ink-3:#616f60;
+  --color-line:#d5d8c9;--color-fill:#edf0e4;--color-cimi:#33583f;--color-cimi-soft:#e2ebd9;
+  & .bg-white {background-color:var(--color-panel)}
+  & :is(h1,h2,h3) {font-family:Spectral,"Songti SC","STSong","SimSun",Georgia,serif}
+  & >aside {background:#263f35;color:#f4efdc}
+  & >aside :is(a,button,.text-ink-2) {color:#d3dfcf}
+  & >aside .bg-white {color:#29362d;background:#fcfaf4}
+  & >aside .bg-white :is(button,.text-ink-2) {color:#374b3b}
+}
+html[data-design=studio] .week-workspace {
+  color-scheme:dark;--color-canvas:#14191e;--color-panel:#1b2227;--color-ink:#e3e9e8;--color-ink-2:#bdc9c9;--color-ink-4:#94a3a7;
+  --color-line:#343e44;--color-line-2:#415155;--color-fill:#273036;--color-fill-2:#303c41;--color-cimi:#a6e1c7;--color-cimi-soft:#273d34;
+  --color-ink-3:#9faeb2;--color-run:#90c7e8;--color-run-soft:#263642;--color-done:#a2d4ac;--color-done-soft:#2a3c30;--color-wait-ink:#dfbc7c;--color-wait-soft:#3d3528;--color-fail-soft:#422d31;
+  & .bg-white {background-color:var(--color-panel)}
+  & .bg-ink.text-white {color:#17221e}
+  & .tabular-nums {font-family:"IBM Plex Mono",Consolas,monospace}
+}
+@media(min-width:980px) {
+  html[data-design=focus] .week-workspace>aside {width:170px}
+  html[data-design=focus] .week-workspace [aria-label="工作面板"] {width:38%}
+  html[data-design=folio] .week-workspace>aside {width:178px}
+  html[data-design=folio] .week-workspace [aria-label="工作面板"] {width:34%;background:#f3f3e9}
+  html[data-design=studio] .week-workspace>aside {width:148px;background:#151b1f}
+  html[data-design=studio] .week-workspace [aria-label="工作面板"] {width:42%;background:#171d21}
+}

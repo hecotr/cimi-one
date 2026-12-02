@@ -1,0 +1,42 @@
+[
+  {
+    "pdf": "atlas-blueprint\\print.pdf",
+    "pages": 4,
+    "blank_pages": []
+  },
+  {
+    "pdf": "brief-editorial\\print.pdf",
+    "pages": 4,
+    "blank_pages": []
+  },
+  {
+    "pdf": "brief-forest\\print.pdf",
+    "pages": 4,
+    "blank_pages": []
+  },
+  {
+    "pdf": "brief-paper\\print.pdf",
+    "pages": 4,
+    "blank_pages": []
+  },
+  {
+    "pdf": "deck-paper\\print.pdf",
+    "pages": 5,
+    "blank_pages": []
+  },
+  {
+    "pdf": "deck-stage\\print.pdf",
+    "pages": 5,
+    "blank_pages": []
+  },
+  {
+    "pdf": "report-editorial\\print.pdf",
+    "pages": 5,
+    "blank_pages": []
+  },
+  {
+    "pdf": "report-minimal\\print.pdf",
+    "pages": 5,
+    "blank_pages": []
+  }
+]

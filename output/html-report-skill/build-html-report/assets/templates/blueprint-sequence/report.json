@@ -1,0 +1,41 @@
+{
+  "title": "Super Agent · 执行泳道",
+  "subtitle": "模板示例 · 2026-11-09 设计材料 · 非实现验收",
+  "template": "blueprint-sequence",
+  "mode": "deck",
+  "structure": "solution",
+  "styles": [
+    "blueprint"
+  ],
+  "motion": "lift",
+  "custom_css": "custom.css",
+  "recommendation": "需要解释跨角色的执行顺序与交接时。",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Super-Agent 产品与执行器设计基线",
+      "location": "设计基线第 1–7 节；示例仅用于展示模板排版",
+      "as_of": "2026-11-09"
+    }
+  ],
+  "sections": [
+    {
+      "id": "summary",
+      "title": "先看结论",
+      "file": "sections/summary.html",
+      "notes": "先说明核心判断，再明确材料仍是设计阶段。示例内容不可直接当作其他项目的事实。",
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "detail",
+      "title": "逐步交接",
+      "file": "sections/detail.html",
+      "notes": "操作局部控件解释因果与边界；不要把设计演示说成运行验证。",
+      "sources": [
+        "S1"
+      ]
+    }
+  ]
+}

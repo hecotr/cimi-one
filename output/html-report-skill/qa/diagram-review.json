@@ -1,0 +1,42 @@
+[
+  {
+    "mode": "atlas",
+    "style": "blueprint",
+    "page": 390,
+    "viewport": 390,
+    "diagram": 850,
+    "container": 314
+  },
+  {
+    "mode": "deck",
+    "style": "paper",
+    "page": 390,
+    "viewport": 390,
+    "diagram": 850,
+    "container": 324
+  },
+  {
+    "mode": "deck",
+    "style": "stage",
+    "page": 390,
+    "viewport": 390,
+    "diagram": 850,
+    "container": 324
+  },
+  {
+    "mode": "report",
+    "style": "editorial",
+    "page": 390,
+    "viewport": 390,
+    "diagram": 850,
+    "container": 326
+  },
+  {
+    "mode": "report",
+    "style": "minimal",
+    "page": 390,
+    "viewport": 390,
+    "diagram": 850,
+    "container": 326
+  }
+]

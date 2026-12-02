@@ -1,0 +1,54 @@
+{
+  "title": "Super Agent｜首版方案汇报",
+  "subtitle": "依据 2026-11-09 设计材料 · 当前能力不作为已实现声明",
+  "mode": "report",
+  "structure": "solution",
+  "styles": [
+    "editorial",
+    "minimal"
+  ],
+  "recommendation": "详细预读需要保留推理过程，采用连续报告：总体建议、责任关系、路径取舍与验证。",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Super-Agent 产品与执行器设计基线",
+      "location": "设计基线 · 已确认方向、实现路径与验证场景",
+      "as_of": "2026-11-09"
+    }
+  ],
+  "custom_css": "custom.css",
+  "sections": [
+    {
+      "id": "summary",
+      "title": "总体建议",
+      "file": "sections/summary.html",
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "roles",
+      "title": "责任关系",
+      "file": "sections/roles.html",
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "options",
+      "title": "路径取舍",
+      "file": "sections/options.html",
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "proof",
+      "title": "验证条件",
+      "file": "sections/proof.html",
+      "sources": [
+        "S1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+
+/* All text is visible without JS; motion enhances, never gates the summary. */
+.motion-tools{display:flex;gap:6px}.motion-tools button{font-size:12px}
+[data-sequence] .sequence-controls{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+[data-sequence] [data-step-to]{border:1px solid var(--line);border-radius:30px;padding:9px 18px;background:var(--surface)}
+[data-sequence] [data-step-to][aria-pressed=true]{background:var(--accent);color:var(--surface);border-color:var(--accent)}
+[data-style=stage] [data-step-to][aria-pressed=true]{color:var(--bg)}
+[data-sequence] [data-step-panel]{border-top:2px solid var(--accent);padding:22px 0;min-height:160px}
+[data-sequence].sequence-ready [data-step-panel][hidden]{display:none}
+.sequence-caption{font-size:12px;color:var(--muted)}
+.sequence-track{height:3px;background:var(--line);margin:12px 0 25px}
+.sequence-track span{display:block;height:100%;width:var(--step-progress,0%);background:var(--accent);transition:width 500ms cubic-bezier(.2,.75,.2,1)}
+[data-map-node]{transition:opacity 250ms,filter 250ms}
+[data-map-node].is-muted{opacity:.25}
+[data-map-node].is-focused{filter:drop-shadow(0 0 6px color-mix(in srgb,var(--accent) 30%,transparent))}
+details.motion-detail{border-top:1px solid var(--line);padding:16px 0}
+details.motion-detail summary{cursor:pointer;font-weight:700}
+details.motion-detail>div{padding:18px 0 2px}
+@media screen and (max-width:540px){.motion-tools{gap:4px}.motion-tools button{padding:6px 8px;font-size:10px}#replay-motion{display:none}}
+@media print{.motion-tools,.sequence-controls,.sequence-caption{display:none!important}[data-sequence] [data-step-panel][hidden]{display:block!important}[data-sequence] [data-step-panel]{min-height:0;break-inside:avoid}body.print-deck [data-sequence]{font-size:18px}body.print-deck [data-step-panel]{padding:12px 0}body.print-deck [data-step-panel] h3{font-size:22px!important}body.print-deck [data-step-panel] p{margin-bottom:8px}[data-map-node]{opacity:1!important;filter:none!important}.sequence-track{display:none}}
+
+html[data-motion=off] *,html[data-motion=off] *:before,html[data-motion=off] *:after{transition:none!important;animation:none!important}
+
+.sequence-visual{width:100%;height:142px;display:block;margin:12px 0 4px;overflow:visible}
+.sequence-visual .scene-line{fill:none;stroke:var(--line);stroke-width:2}
+.sequence-visual .scene-marker{fill:var(--accent);cx:calc(80px + var(--step-index,0)*250px);transition:cx 600ms cubic-bezier(.2,.75,.2,1)}
+.sequence-visual .scene-node circle{fill:var(--surface);stroke:var(--accent);stroke-width:2}
+.sequence-visual .scene-node text{fill:var(--ink);font:17px "Microsoft YaHei",sans-serif;text-anchor:middle}
+.sequence-visual .scene-node .scene-number{font:15px Consolas,monospace;fill:var(--accent)}
+.sequence-visual .scene-node.is-focused circle{fill:var(--accent)}
+.sequence-visual .scene-node.is-focused .scene-number{fill:var(--surface)}
+[data-style=stage] .sequence-visual .scene-node.is-focused .scene-number{fill:var(--bg)}
+.sequence-with-scene [data-step-panel]{min-height:130px;padding:16px 0}
+@media screen and (max-width:540px){.sequence-visual{display:none}}
+@media print{.sequence-visual{display:none!important}.sequence-with-scene [data-step-panel]{min-height:0}}

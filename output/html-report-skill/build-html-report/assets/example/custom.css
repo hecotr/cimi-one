@@ -1,0 +1,7 @@
+.route-picker{display:flex;gap:12px;flex-wrap:wrap;margin:25px 0}.route-picker button[aria-pressed="true"]{background:var(--accent);color:var(--surface);border-color:var(--accent)}.route-result{margin:24px 0}
+[data-style="editorial"] #summary .evidence-list{border-left:2px solid var(--accent);padding-left:18px}
+[data-style="forest"] #summary .aside-note{background:var(--accent);color:var(--surface);border-radius:12px}
+[data-style="forest"] #summary .aside-note .badge{color:var(--surface)}
+[data-style="minimal"] #summary .evidence-list strong{display:inline;margin-right:8px}
+[data-style="stage"] .route-picker button[aria-pressed="true"]{color:var(--bg)}
+@media print{.route-picker{display:none}}

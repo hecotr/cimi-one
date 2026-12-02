@@ -1,0 +1,1 @@
+module.exports={content:["./index.html","./src/**/*.{ts,tsx}","./components/ui/tabs.tsx"],theme:{extend:{colors:{background:"hsl(var(--background))",foreground:"hsl(var(--foreground))",muted:"hsl(var(--muted))","muted-foreground":"hsl(var(--muted-foreground))",ring:"hsl(var(--ring))"},borderRadius:{lg:"var(--radius)"}}},plugins:[]};

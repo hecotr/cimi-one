@@ -1,0 +1,331 @@
+{
+  "checks": [
+    {
+      "width": 1280,
+      "key": "brief",
+      "slide": 1,
+      "overflow": false,
+      "visibleSlides": 0,
+      "oversize": []
+    },
+    {
+      "width": 1280,
+      "key": "deck",
+      "slide": 1,
+      "overflow": false,
+      "visibleSlides": 1,
+      "oversize": []
+    },
+    {
+      "width": 1280,
+      "key": "deck",
+      "slide": 2,
+      "overflow": false,
+      "visibleSlides": 1,
+      "oversize": []
+    },
+    {
+      "width": 1280,
+      "key": "deck",
+      "slide": 3,
+      "overflow": false,
+      "visibleSlides": 1,
+      "oversize": []
+    },
+    {
+      "width": 1280,
+      "key": "deck",
+      "slide": 4,
+      "overflow": false,
+      "visibleSlides": 1,
+      "oversize": []
+    },
+    {
+      "width": 1280,
+      "key": "deck",
+      "slide": 5,
+      "overflow": false,
+      "visibleSlides": 1,
+      "oversize": []
+    },
+    {
+      "width": 1280,
+      "key": "deck",
+      "slide": 6,
+      "overflow": false,
+      "visibleSlides": 1,
+      "oversize": []
+    },
+    {
+      "width": 1280,
+      "key": "strategy",
+      "slide": 1,
+      "overflow": false,
+      "visibleSlides": 0,
+      "oversize": []
+    },
+    {
+      "width": 1024,
+      "key": "brief",
+      "slide": 1,
+      "overflow": false,
+      "visibleSlides": 0,
+      "oversize": []
+    },
+    {
+      "width": 1024,
+      "key": "deck",
+      "slide": 1,
+      "overflow": false,
+      "visibleSlides": 1,
+      "oversize": []
+    },
+    {
+      "width": 1024,
+      "key": "deck",
+      "slide": 2,
+      "overflow": false,
+      "visibleSlides": 1,
+      "oversize": []
+    },
+    {
+      "width": 1024,
+      "key": "deck",
+      "slide": 3,
+      "overflow": false,
+      "visibleSlides": 1,
+      "oversize": []
+    },
+    {
+      "width": 1024,
+      "key": "deck",
+      "slide": 4,
+      "overflow": false,
+      "visibleSlides": 1,
+      "oversize": []
+    },
+    {
+      "width": 1024,
+      "key": "deck",
+      "slide": 5,
+      "overflow": false,
+      "visibleSlides": 1,
+      "oversize": []
+    },
+    {
+      "width": 1024,
+      "key": "deck",
+      "slide": 6,
+      "overflow": false,
+      "visibleSlides": 1,
+      "oversize": []
+    },
+    {
+      "width": 1024,
+      "key": "strategy",
+      "slide": 1,
+      "overflow": false,
+      "visibleSlides": 0,
+      "oversize": []
+    },
+    {
+      "width": 736,
+      "key": "brief",
+      "slide": 1,
+      "overflow": false,
+      "visibleSlides": 0,
+      "oversize": []
+    },
+    {
+      "width": 736,
+      "key": "deck",
+      "slide": 1,
+      "overflow": false,
+      "visibleSlides": 1,
+      "oversize": []
+    },
+    {
+      "width": 736,
+      "key": "deck",
+      "slide": 2,
+      "overflow": false,
+      "visibleSlides": 1,
+      "oversize": []
+    },
+    {
+      "width": 736,
+      "key": "deck",
+      "slide": 3,
+      "overflow": false,
+      "visibleSlides": 1,
+      "oversize": []
+    },
+    {
+      "width": 736,
+      "key": "deck",
+      "slide": 4,
+      "overflow": false,
+      "visibleSlides": 1,
+      "oversize": []
+    },
+    {
+      "width": 736,
+      "key": "deck",
+      "slide": 5,
+      "overflow": false,
+      "visibleSlides": 1,
+      "oversize": []
+    },
+    {
+      "width": 736,
+      "key": "deck",
+      "slide": 6,
+      "overflow": false,
+      "visibleSlides": 1,
+      "oversize": []
+    },
+    {
+      "width": 736,
+      "key": "strategy",
+      "slide": 1,
+      "overflow": false,
+      "visibleSlides": 0,
+      "oversize": []
+    },
+    {
+      "width": 390,
+      "key": "brief",
+      "slide": 1,
+      "overflow": false,
+      "visibleSlides": 0,
+      "oversize": []
+    },
+    {
+      "width": 390,
+      "key": "deck",
+      "slide": 1,
+      "overflow": false,
+      "visibleSlides": 1,
+      "oversize": []
+    },
+    {
+      "width": 390,
+      "key": "deck",
+      "slide": 2,
+      "overflow": false,
+      "visibleSlides": 1,
+      "oversize": []
+    },
+    {
+      "width": 390,
+      "key": "deck",
+      "slide": 3,
+      "overflow": false,
+      "visibleSlides": 1,
+      "oversize": []
+    },
+    {
+      "width": 390,
+      "key": "deck",
+      "slide": 4,
+      "overflow": false,
+      "visibleSlides": 1,
+      "oversize": []
+    },
+    {
+      "width": 390,
+      "key": "deck",
+      "slide": 5,
+      "overflow": false,
+      "visibleSlides": 1,
+      "oversize": []
+    },
+    {
+      "width": 390,
+      "key": "deck",
+      "slide": 6,
+      "overflow": false,
+      "visibleSlides": 1,
+      "oversize": []
+    },
+    {
+      "width": 390,
+      "key": "strategy",
+      "slide": 1,
+      "overflow": false,
+      "visibleSlides": 0,
+      "oversize": []
+    },
+    {
+      "width": 320,
+      "key": "brief",
+      "slide": 1,
+      "overflow": false,
+      "visibleSlides": 0,
+      "oversize": []
+    },
+    {
+      "width": 320,
+      "key": "deck",
+      "slide": 1,
+      "overflow": false,
+      "visibleSlides": 1,
+      "oversize": []
+    },
+    {
+      "width": 320,
+      "key": "deck",
+      "slide": 2,
+      "overflow": false,
+      "visibleSlides": 1,
+      "oversize": []
+    },
+    {
+      "width": 320,
+      "key": "deck",
+      "slide": 3,
+      "overflow": false,
+      "visibleSlides": 1,
+      "oversize": []
+    },
+    {
+      "width": 320,
+      "key": "deck",
+      "slide": 4,
+      "overflow": false,
+      "visibleSlides": 1,
+      "oversize": []
+    },
+    {
+      "width": 320,
+      "key": "deck",
+      "slide": 5,
+      "overflow": false,
+      "visibleSlides": 1,
+      "oversize": []
+    },
+    {
+      "width": 320,
+      "key": "deck",
+      "slide": 6,
+      "overflow": false,
+      "visibleSlides": 1,
+      "oversize": []
+    },
+    {
+      "width": 320,
+      "key": "strategy",
+      "slide": 1,
+      "overflow": false,
+      "visibleSlides": 0,
+      "oversize": []
+    }
+  ],
+  "issues": [],
+  "errors": [],
+  "external": [],
+  "galleryOverflow": false,
+  "interactions": "passed",
+  "print": "all 6 slides visible",
+  "localLinks": "passed"
+}

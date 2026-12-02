@@ -1,0 +1,22 @@
+{
+  "template": {
+    "id": "paper-dossier",
+    "name": "批注证据简报",
+    "style": "paper",
+    "mode": "brief",
+    "structure": "research",
+    "layout": "finding headline + evidence table + margin notes",
+    "motion": "fade",
+    "fit": "调研材料包含事实、推断与未决问题，需要可追溯判断时。",
+    "required_fields": [
+      "核心发现",
+      "证据位置",
+      "事实状态",
+      "待核实事项"
+    ],
+    "preview_sections": 2
+  },
+  "status": "template-example-needs-content-review",
+  "source_note": "Super Agent example is based on the 2026-11-09 design snapshot, not the user's future report facts.",
+  "authoring": "Replace example conclusions, evidence, boundary, sources and notes; add/remove sections according to the document. Preserve selected mode/structure/style unless user changes it."
+}

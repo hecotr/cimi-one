@@ -1,0 +1,86 @@
+{
+  "html": "D:\\cc\\cimi-super-agent\\output\\html-report-skill\\demo\\brief\\report-editorial.html",
+  "mode": "brief",
+  "sections": 3,
+  "results": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "section": "summary",
+      "issues": []
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "section": "options",
+      "issues": []
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "section": "proof",
+      "issues": []
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "section": "summary",
+      "issues": []
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "section": "options",
+      "issues": []
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "section": "proof",
+      "issues": []
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "section": "summary",
+      "issues": []
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "section": "options",
+      "issues": []
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "section": "proof",
+      "issues": []
+    }
+  ],
+  "errors": [],
+  "networkRequests": [],
+  "notesOpened": true,
+  "sourcesOpened": true,
+  "printedSections": 3,
+  "passed": true,
+  "scope": "Geometry, offline network requests, navigation, dialogs, print visibility. Visual and content review still required."
+}

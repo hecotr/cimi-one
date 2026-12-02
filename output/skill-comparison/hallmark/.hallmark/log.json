@@ -1,0 +1,33 @@
+[
+  {
+    "shape": "Map / Diagram",
+    "theme": "blueprint",
+    "axes": "mid/geometric-sans/neutral",
+    "hero": "Banner",
+    "nav": "slab",
+    "footer": "colophon block",
+    "imagery": "proposed system diagram",
+    "entry": "index.html",
+    "sections": [
+      "conclusion",
+      "system relationships",
+      "task evidence register",
+      "acceptance",
+      "decision",
+      "colophon"
+    ],
+    "signature": "persistent task above replaceable executor",
+    "waived": [],
+    "prompt": "Super-Agent executive report, conclusion first, real design stage",
+    "date": "2026-11-16",
+    "mode": "build",
+    "fingerprint": {
+      "heading": "left aligned drafted type",
+      "body": "proposed system, evidence register, decisions",
+      "dividers": "Blueprint single and double keylines",
+      "action": "inline decision anchor",
+      "imagery": "real proposed responsibility diagram",
+      "motion": "static"
+    }
+  }
+]
